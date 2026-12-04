@@ -15,6 +15,7 @@
 html{scroll-behavior:smooth;background:var(--cream);color:var(--ink);font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}
 body{overflow-x:hidden;background:var(--cream)}
 a{color:inherit;text-decoration:none}
+button{font-family:inherit;border:none;background:none;cursor:pointer;color:inherit;-webkit-appearance:none;appearance:none}
 img{display:block}
 .u-link{position:relative;display:inline-block}
 .u-link::after{content:"";position:absolute;left:0;bottom:2px;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left center;transition:transform 180ms var(--ease-out)}
@@ -40,6 +41,7 @@ img{display:block}
 .yellow-pill{display:inline-flex;align-items:center;justify-content:center;min-width:230px;height:72px;padding:0 28px;background:var(--yellow);color:var(--ink);border-radius:50px;font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.03em;transition:transform 160ms var(--ease-out)}
 .yellow-pill:hover{transform:translateY(-2px)}.yellow-pill:active{transform:scale(.98)}
 .ghost-link{color:var(--white);font-size:18px}
+.hero-docs{display:inline-flex;align-items:center;gap:24px;flex-wrap:wrap}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(190px,19vw,280px);gap:clamp(36px,5vw,64px);align-items:center;max-width:1340px;margin:0 auto}
 .hero-photo{width:100%;aspect-ratio:1/1;border-radius:36px;overflow:hidden;background:var(--well-bg)}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
@@ -47,13 +49,21 @@ img{display:block}
 .cta-band{position:relative;z-index:4;text-align:center;padding:clamp(56px,6.5vw,84px) 50px}
 .cta-band--yellow{background:var(--yellow)}
 .cta-band--green{background:var(--green)}
-.cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;max-width:100%;border-radius:60px;padding:22px 44px;font-size:clamp(19px,2.1vw,30px);line-height:1.15;font-weight:700;letter-spacing:-.025em;transition:transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.cta-line{font-size:clamp(23px,2.8vw,38px);line-height:1.12;font-weight:700;letter-spacing:-.028em;max-width:20ch;margin:0 auto}
+.cta-band--green .cta-line{color:var(--white)}
+.cta-choices{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:60px;padding:18px 32px;font-size:clamp(16px,1.5vw,20px);font-weight:700;letter-spacing:-.01em;transition:transform 150ms var(--ease-out),box-shadow 150ms var(--ease-out)}
 .cta-band--yellow .cta-btn{background:var(--green);color:var(--white)}
 .cta-band--green .cta-btn{background:var(--yellow);color:var(--ink)}
-.cta-btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.cta-btn--alt{background:transparent!important;border:2px solid currentColor}
+.cta-band--yellow .cta-btn--alt{color:var(--green)}
+.cta-band--green .cta-btn--alt{color:var(--yellow)}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.14)}
 .cta-btn:active{transform:scale(.985);box-shadow:none}
-.cta-btn .arr{font-weight:400}
-.cta-sub{margin-top:18px;font-size:16px;opacity:.72}
+.cta-copy{border-radius:60px;padding:18px 26px;font-size:clamp(15px,1.4vw,18px);font-weight:400;text-decoration:underline;text-underline-offset:3px}
+.cta-band--green .cta-copy{color:rgba(255,255,255,.88)}
+.cta-band--yellow .cta-copy{color:var(--ink)}
+.cta-sub{margin-top:18px;font-size:15px;opacity:.7}
 .cta-band--green .cta-sub{color:rgba(255,255,255,.8)}
 /* BANDS */
 .band{position:relative;padding:clamp(72px,9vw,124px) 50px;z-index:4}
@@ -131,12 +141,18 @@ img{display:block}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 600ms var(--ease-out),transform 600ms var(--ease-out)}
 .reveal.is-visible{opacity:1;transform:none}
 @media(max-width:800px){
+.hero-headline{font-size:27px;line-height:1.14;letter-spacing:-.018em}
+.hero-actions{flex-direction:column;align-items:stretch;gap:14px}
+.hero-actions .yellow-pill{width:100%;min-width:0}
+.hero-docs{gap:28px;margin-top:6px}
+
 .cta-band{padding:52px 22px}
 .cta-btn{padding:20px 26px;font-size:19px}
 .hero{padding:88px 22px 56px}
 .hero-grid{grid-template-columns:minmax(0,1fr);gap:36px}
 .hero-photo{max-width:320px;border-radius:32px;animation:none;opacity:1}
-.nav-pill{top:14px;right:14px;left:14px;justify-content:center;gap:16px;height:46px;padding:0 12px;overflow-x:auto}
+.nav-pill{top:14px;right:12px;left:12px;justify-content:flex-start;gap:15px;height:46px;padding:0 15px;border-radius:16px;overflow-x:auto;scrollbar-width:none}
+.nav-pill::-webkit-scrollbar{display:none}
 .nav-pill a{font-size:13px;height:46px;white-space:nowrap}
 
 .band{padding:64px 22px}
@@ -171,8 +187,10 @@ img{display:block}
     <div class="hero-actions">
       <a class="yellow-pill" href="#work">See selected work</a>
       <a class="yellow-pill" href="#rewrites">Read the rewrites</a>
-      <a class="ghost-link u-link" href="Bud-Hennekes-Resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a class="ghost-link u-link" href="Bud-Hennekes-Cover-Letter.pdf" target="_blank" rel="noopener">Cover letter</a>
+      <span class="hero-docs">
+        <a class="ghost-link u-link" href="Bud-Hennekes-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="ghost-link u-link" href="Bud-Hennekes-Cover-Letter.pdf" target="_blank" rel="noopener">Cover letter</a>
+      </span>
     </div>
    </div>
    <div class="hero-photo"><img src="bud-portrait.png" alt="Bud Hennekes"></div>
@@ -188,9 +206,14 @@ img{display:block}
   </section>
 
 
-  <section class="cta-band cta-band--yellow" aria-label="Get in touch">
-    <a class="cta-btn" href="mailto:bud@aboundlessworld.com?subject=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member">I&rsquo;ve seen enough, I want to talk to Bud <span class="arr">&#8599;</span></a>
-    <p class="cta-sub">Opens an email, mostly written for you.</p>
+  <section class="cta-band cta-band--yellow" aria-label="Contact Bud">
+    <p class="cta-line">I&rsquo;ve seen enough, I want to talk to Bud.</p>
+    <div class="cta-choices">
+      <a class="cta-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=bud%40aboundlessworld.com&amp;su=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member" target="_blank" rel="noopener">Open in Gmail &#8599;</a>
+      <a class="cta-btn cta-btn--alt" href="mailto:bud@aboundlessworld.com?subject=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member">Open in Mail &#8599;</a>
+      <button type="button" class="cta-copy" data-copy="bud@aboundlessworld.com">Copy bud@aboundlessworld.com</button>
+    </div>
+    <p class="cta-sub">Subject and message already written.</p>
   </section>
 
   <section class="band band--green" id="campaign">
@@ -247,9 +270,14 @@ img{display:block}
   </section>
 
 
-  <section class="cta-band cta-band--green" aria-label="Schedule a call">
-    <a class="cta-btn" href="mailto:bud@aboundlessworld.com?subject=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member">Schedule a call with Bud <span class="arr">&#8599;</span></a>
-    <p class="cta-sub">Opens an email, mostly written for you.</p>
+  <section class="cta-band cta-band--green" aria-label="Contact Bud">
+    <p class="cta-line">Schedule a call with Bud.</p>
+    <div class="cta-choices">
+      <a class="cta-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=bud%40aboundlessworld.com&amp;su=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member" target="_blank" rel="noopener">Open in Gmail &#8599;</a>
+      <a class="cta-btn cta-btn--alt" href="mailto:bud@aboundlessworld.com?subject=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member">Open in Mail &#8599;</a>
+      <button type="button" class="cta-copy" data-copy="bud@aboundlessworld.com">Copy bud@aboundlessworld.com</button>
+    </div>
+    <p class="cta-sub">Subject and message already written.</p>
   </section>
 
   <section class="band band--yellow" id="contact">
@@ -303,6 +331,18 @@ img{display:block}
   row.addEventListener('scroll',function(){window.requestAnimationFrame(sync);},{passive:true});
   window.addEventListener('resize',sync);
   sync();
+})();
+
+(function(){
+  document.querySelectorAll('.cta-copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-copy'),old=b.textContent;
+      function done(){b.textContent='Copied';setTimeout(function(){b.textContent=old;},1800);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(v).then(done,function(){window.prompt('Copy this address:',v);});
+      }else{window.prompt('Copy this address:',v);}
+    });
+  });
 })();
 </script>
 </body>
