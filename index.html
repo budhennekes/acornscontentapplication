@@ -129,6 +129,13 @@ img{display:block}
 .quote cite{display:block;margin-top:18px;font-style:normal;font-weight:700;font-size:17px}
 .quote span{display:block;font-size:15px;opacity:.7;margin-top:2px}
 /* ASIDE */
+.fn-ref{color:inherit;text-decoration:none;cursor:pointer}
+.fn-ref sup{font-size:.62em;padding:0 1px}
+.fn-ref:hover sup,.fn-ref:focus-visible sup{text-decoration:underline}
+#fn1{scroll-margin-top:90px;scroll-margin-bottom:40px;border-radius:6px;transition:background-color 220ms var(--ease-out),color 220ms var(--ease-out)}
+#fn1:target{background:var(--yellow);color:var(--ink);padding:3px 9px}
+.aside-standalone{max-width:760px;margin:0 auto;padding:54px 28px 10px;text-align:center}
+@media(max-width:800px){.aside-standalone{padding:36px 20px 4px}}
 .aside-note{border-left:3px solid var(--yellow);padding:4px 0 4px 18px;margin-top:clamp(50px,6vw,80px);max-width:70ch;font-size:17px;line-height:1.5;opacity:.9}
 /* CONTACT + FOOTER */
 .contact-lines{font-size:clamp(30px,4vw,48px);line-height:1.1;font-weight:700;letter-spacing:-.031em}
@@ -183,7 +190,7 @@ img{display:block}
       <span class="reveal-mask"><span class="reveal-line l2">people and their money,</span></span>
       <span class="reveal-mask"><span class="reveal-line l3">so nothing gets in the way.</span></span>
     </h1>
-    <p class="hero-sub">I&rsquo;m Bud Hennekes, and I&rsquo;m excited to apply for the Sr. Copywriter role at Acorns. I bring 10+ years of experience and a unique blend of product, campaign, and brand copywriting&mdash;across fintech, marketing, and consumer tech.<sup>1</sup></p>
+    <p class="hero-sub">I&rsquo;m Bud Hennekes, and I&rsquo;m excited to apply for the Sr. Copywriter role at Acorns. I bring 10+ years of experience and a unique blend of product, campaign, and brand copywriting&mdash;across fintech, marketing, and consumer tech.<a class="fn-ref" href="#fn1" aria-label="Jump to footnote 1"><sup>1</sup></a></p>
     <div class="hero-actions">
       <a class="yellow-pill" href="#work">See selected work</a>
       <a class="yellow-pill" href="#rewrites">Read the rewrites</a>
@@ -227,6 +234,8 @@ img{display:block}
     </div>
   </section>
 
+    <p class="aside-note aside-standalone reveal"><strong>Speaking of values:</strong> I believe in finding a way. Like trading Gary Vaynerchuk five Super Nintendo games for five minutes of his time, then traveling 1,000 miles for a job at VaynerMedia. That&rsquo;s how I got into marketing. <a class="u-link" href="https://collegeinfogeek.com/bud-hennekes/" target="_blank" rel="noopener">Listen here &#8599;</a></p>
+
   <section class="band band--cream" id="rewrites">
     <div class="band-inner">
       <h2 class="section-heading reveal">Before &amp; after</h2>
@@ -238,7 +247,7 @@ img{display:block}
 <div class="pane"><p class="pane-label">Before</p><img src="assets/acorns-before-early-detail.png" alt="Original Acorns Early copy" loading="lazy"><a class="pane-enlarge u-link" href="assets/acorns-before-early.png" target="_blank" rel="noopener">Enlarge &#8599;</a></div>
 <div class="pane pane--after"><p class="pane-label">After</p><p class="after-line">We handle the lessons. You celebrate the wins.</p><p class="after-sub">They build habits that last.</p></div></div></div><div class="rw reveal"><p class="rw-name">Careers at Acorns</p><div class="compare">
 <div class="pane"><p class="pane-label">Before</p><img src="assets/acorns-before-careers-detail.png" alt="Original Careers at Acorns copy" loading="lazy"><a class="pane-enlarge u-link" href="assets/acorns-before-careers.png" target="_blank" rel="noopener">Enlarge &#8599;</a></div>
-<div class="pane pane--after"><p class="pane-label">After</p><p class="after-line">Making saving and investing feel simple is the hard part.</p><p class="after-sub">That is the work we do every day, for everyone. Come help us do it.</p></div></div></div>
+<div class="pane pane--after"><p class="pane-label">After</p><p class="after-line">Making saving and investing feel simple is the hard part.</p><p class="after-sub">We take it on every day for the up-and-coming. Come join us.</p></div></div></div>
       <p class="spec-note">Independent concepts written for this application. Not produced for or approved by Acorns.</p>
     </div>
   </section>
@@ -265,7 +274,6 @@ img{display:block}
     <div class="band-inner">
       <h2 class="section-heading reveal">Nice things nice people have said about me</h2>
       <div class="quote-grid"><blockquote class="quote reveal"><p>&ldquo;Working with Bud is easy. His copy is consistent, he’s always pushing to use AI to work smarter, and he has a real feel for what Schwab needs. Best of all, he makes the whole team look good.&rdquo;</p><cite>Jill Bailey<span>Account Executive, Third Rail Creative</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;I’ve worked with Bud for four years, and he’s been instrumental in growing my AI newsletter, The Future Blueprint, and in marketing The Fintech Blueprint, my newsletter and podcast decoding the technology reshaping financial services. What consistently impresses me is his rare instinct for finding better ways to reach an audience, and how he acts on it before anyone asks.&rdquo;</p><cite>Lex Sokolin<span>Author, The Fintech Blueprint</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;During my time as Head of Growth at CXL, I had the opportunity to manage Bud and was consistently impressed by how quickly he grew and continued to raise the bar for CXL’s content. In particular, he did an exceptional job managing CXL’s roster of contributors and ensuring their work met the company’s exceptionally high standards.&rdquo;</p><cite>Alex Akins<span>VP of Growth &amp; Ops, Sturdy.ai</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;I’ve had the good fortune of working with Bud at both CXL and Third Rail Creative. When we needed a senior fintech writer at 3RC, I recommended him because I already knew I could trust his work. Bud brings real care to important projects, and I was glad to have the chance to work with him again.&rdquo;</p><cite>Annie Blalock Townsend<span>Account Executive, Third Rail Creative</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud was an invaluable mentor to me during our time together at MoonPay. He struck the perfect balance between constructive feedback and pushing me to do my best work. I still carry the many lessons he taught me about writing and content marketing into my current role.&rdquo;</p><cite>Corey Barchat<span>SEO Content Manager, Fanatics</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud demonstrated not only his passion for producing high-quality content, but also the ability to think strategically about what separates good from meh.&rdquo;</p><cite>Brendan Hufford<span>SEO Director, Clique Studios</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud was my go-to when I needed high-quality B2B content quickly. It’s refreshing to work with someone who clearly lives and breathes the content space.&rdquo;</p><cite>Jessica Foster<span>Founder, Keys &amp; Copy</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud produced high-quality, long-form case studies. He understood our audience, incorporated our core messaging, and perfectly captured our brand. His work helped drive SEO and new business revenue.&rdquo;</p><cite>Steven Fitz<span>Product, Heap.io</span></cite></blockquote></div>
-      <p class="aside-note reveal"><strong>Find a way.</strong> I traded Gary Vaynerchuk five Super Nintendo games for five minutes of his time, then traveled 1,000 miles to use them. That is how I got into marketing. <a class="u-link" href="https://collegeinfogeek.com/bud-hennekes/" target="_blank" rel="noopener">Listen here &#8599;</a></p>
     </div>
   </section>
 
@@ -299,7 +307,7 @@ img{display:block}
       <p>Bud Hennekes &middot; Sr. Copywriter application for Acorns</p>
       <p><a class="u-link" href="Bud-Hennekes-Resume.pdf" target="_blank" rel="noopener">Resume</a> &nbsp; <a class="u-link" href="Bud-Hennekes-Cover-Letter.pdf" target="_blank" rel="noopener">Cover letter</a></p>
     </div>
-    <p class="footnote">1. 100% human typed em-dash.</p>
+    <p class="footnote" id="fn1" tabindex="-1">1. 100% human typed em-dash.</p>
   </div>
 </footer>
 
