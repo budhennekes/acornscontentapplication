@@ -43,6 +43,18 @@ img{display:block}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(190px,19vw,280px);gap:clamp(36px,5vw,64px);align-items:center;max-width:1340px;margin:0 auto}
 .hero-photo{width:100%;aspect-ratio:1/1;border-radius:36px;overflow:hidden;background:var(--well-bg)}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+
+.cta-band{position:relative;z-index:4;text-align:center;padding:clamp(56px,6.5vw,84px) 50px}
+.cta-band--yellow{background:var(--yellow)}
+.cta-band--green{background:var(--green)}
+.cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;max-width:100%;border-radius:60px;padding:22px 44px;font-size:clamp(19px,2.1vw,30px);line-height:1.15;font-weight:700;letter-spacing:-.025em;transition:transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.cta-band--yellow .cta-btn{background:var(--green);color:var(--white)}
+.cta-band--green .cta-btn{background:var(--yellow);color:var(--ink)}
+.cta-btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.cta-btn:active{transform:scale(.985);box-shadow:none}
+.cta-btn .arr{font-weight:400}
+.cta-sub{margin-top:18px;font-size:16px;opacity:.72}
+.cta-band--green .cta-sub{color:rgba(255,255,255,.8)}
 /* BANDS */
 .band{position:relative;padding:clamp(72px,9vw,124px) 50px;z-index:4}
 .band--cream{background:var(--cream)}
@@ -119,6 +131,8 @@ img{display:block}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity 600ms var(--ease-out),transform 600ms var(--ease-out)}
 .reveal.is-visible{opacity:1;transform:none}
 @media(max-width:800px){
+.cta-band{padding:52px 22px}
+.cta-btn{padding:20px 26px;font-size:19px}
 .hero{padding:88px 22px 56px}
 .hero-grid{grid-template-columns:minmax(0,1fr);gap:36px}
 .hero-photo{max-width:320px;border-radius:32px;animation:none;opacity:1}
@@ -173,6 +187,12 @@ img{display:block}
     </div>
   </section>
 
+
+  <section class="cta-band cta-band--yellow" aria-label="Get in touch">
+    <a class="cta-btn" href="mailto:bud@aboundlessworld.com?subject=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member">I&rsquo;ve seen enough, I want to talk to Bud <span class="arr">&#8599;</span></a>
+    <p class="cta-sub">Opens an email, mostly written for you.</p>
+  </section>
+
   <section class="band band--green" id="campaign">
     <div class="band-inner center">
       <h2 class="section-heading reveal">Some headlines I couldn&rsquo;t help writing.</h2>
@@ -224,6 +244,12 @@ img{display:block}
       <div class="quote-grid"><blockquote class="quote reveal"><p>&ldquo;Working with Bud is easy. His copy is consistent, he’s always pushing to use AI to work smarter, and he has a real feel for what Schwab needs. Best of all, he makes the whole team look good.&rdquo;</p><cite>Jill Bailey<span>Account Executive, Third Rail Creative</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;I’ve worked with Bud for four years, and he’s been instrumental in growing my AI newsletter, The Future Blueprint, and in marketing The Fintech Blueprint, my newsletter and podcast decoding the technology reshaping financial services. What consistently impresses me is his rare instinct for finding better ways to reach an audience, and how he acts on it before anyone asks.&rdquo;</p><cite>Lex Sokolin<span>Author, The Fintech Blueprint</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;During my time as Head of Growth at CXL, I had the opportunity to manage Bud and was consistently impressed by how quickly he grew and continued to raise the bar for CXL’s content. In particular, he did an exceptional job managing CXL’s roster of contributors and ensuring their work met the company’s exceptionally high standards.&rdquo;</p><cite>Alex Akins<span>VP of Growth &amp; Ops, Sturdy.ai</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;I’ve had the good fortune of working with Bud at both CXL and Third Rail Creative. When we needed a senior fintech writer at 3RC, I recommended him because I already knew I could trust his work. Bud brings real care to important projects, and I was glad to have the chance to work with him again.&rdquo;</p><cite>Annie Blalock Townsend<span>Account Executive, Third Rail Creative</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud was an invaluable mentor to me during our time together at MoonPay. He struck the perfect balance between constructive feedback and pushing me to do my best work. I still carry the many lessons he taught me about writing and content marketing into my current role.&rdquo;</p><cite>Corey Barchat<span>SEO Content Manager, Fanatics</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud demonstrated not only his passion for producing high-quality content, but also the ability to think strategically about what separates good from meh.&rdquo;</p><cite>Brendan Hufford<span>SEO Director, Clique Studios</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud was my go-to when I needed high-quality B2B content quickly. It’s refreshing to work with someone who clearly lives and breathes the content space.&rdquo;</p><cite>Jessica Foster<span>Founder, Keys &amp; Copy</span></cite></blockquote><blockquote class="quote reveal"><p>&ldquo;Bud produced high-quality, long-form case studies. He understood our audience, incorporated our core messaging, and perfectly captured our brand. His work helped drive SEO and new business revenue.&rdquo;</p><cite>Steven Fitz<span>Product, Heap.io</span></cite></blockquote></div>
       <p class="aside-note reveal"><strong>Find a way.</strong> I traded Gary Vaynerchuk five Super Nintendo games for five minutes of his time, then traveled 1,000 miles to use them. That is how I got into marketing. <a class="u-link" href="https://collegeinfogeek.com/bud-hennekes/" target="_blank" rel="noopener">Listen here &#8599;</a></p>
     </div>
+  </section>
+
+
+  <section class="cta-band cta-band--green" aria-label="Schedule a call">
+    <a class="cta-btn" href="mailto:bud@aboundlessworld.com?subject=Let%27s%20chat%20about%20Acorns&amp;body=Hi%20Bud%2C%0A%0AWe%20loved%20your%20resume%20and%20site%2C%20and%20would%20love%20to%20chat%20more%21%0A%0AHow%27s%20your%20schedule%20looking%3F%0A%0A-Awesome%20Acorns%20team%20member">Schedule a call with Bud <span class="arr">&#8599;</span></a>
+    <p class="cta-sub">Opens an email, mostly written for you.</p>
   </section>
 
   <section class="band band--yellow" id="contact">
